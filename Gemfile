@@ -21,6 +21,8 @@ group :development, :test do
 end
 
 group :development do
+  gem 'rubocop'
+  gem 'htmlbeautifier'
   gem "web-console",         "4.2.0"
   gem "solargraph",          "0.53.4"
   gem "irb",                 "~> 1.13"
