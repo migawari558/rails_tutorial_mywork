@@ -298,6 +298,10 @@ GEM
       unicode-display_width (>= 2.4.0, < 4.0)
     rubocop-ast (1.42.0)
       parser (>= 3.3.7.2)
+    ruby-lsp (0.14.0)
+      language_server-protocol (~> 3.17.0)
+      prism (>= 0.19.0, < 0.22)
+      sorbet-runtime (>= 0.5.10782)
     ruby-progressbar (1.13.0)
     rubyzip (2.4.1)
     sassc (2.4.0)
@@ -333,6 +337,7 @@ GEM
       tilt (~> 2.0)
       yard (~> 0.9, >= 0.9.24)
       yard-solargraph (~> 0.1)
+    sorbet-runtime (0.5.12163)
     sprockets (4.2.2)
       concurrent-ruby (~> 1.0)
       logger
@@ -410,6 +415,7 @@ DEPENDENCIES
   reline (= 0.5.10)
   repl_type_completor (= 0.1.2)
   rubocop
+  ruby-lsp
   sassc-rails (= 2.1.2)
   selenium-webdriver (= 4.8.3)
   solargraph (= 0.53.4)
