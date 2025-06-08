@@ -7,7 +7,7 @@
     watch(%r{app/views/layouts/*}) { interface_tests }
     watch(%r{^app/models/(.*?)\.rb$}) do |matches|
       ["test/models/#{matches[1]}_test.rb",
-       "test/integration/microposts_interface_test.rb"]
+        "test/integration/microposts_interface_test.rb"]
     end
     watch(%r{^test/fixtures/(.*?)\.yml$}) do |matches|
       "test/models/#{matches[1].singularize}_test.rb"
@@ -47,7 +47,7 @@
     end
     watch('app/controllers/relationships_controller.rb') do
       ['test/controllers/relationships_controller_test.rb',
-       'test/integration/following_test.rb']
+        'test/integration/following_test.rb']
     end
   end
 
