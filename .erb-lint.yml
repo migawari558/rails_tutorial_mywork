@@ -1,0 +1,18 @@
+---
+EnableDefaultLinters: true
+linters:
+  # RuboCopを使ってERB内のRubyコードをチェックする
+  RuboCop:
+    enabled: true
+    # ここにRuboCopの設定ファイルを指定
+    rubocop_config: .rubocop.yml
+
+  # HTMLの文法をチェックする
+  ErbSafety:
+    enabled: true
+  FinalNewline:
+    enabled: true
+  SelfClosingTag:
+    enabled: true
+  TrailingWhitespace:
+    enabled: true

@@ -1,0 +1,23 @@
+version: '3'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VARIANT: '3.3-bullseye'
+        BUNDLER_VERSION: '2.3.14'
+        RAILS_VERSIONS: '7.2.1'
+        NODE_VERSION: '16'
+    environment:
+      BINDING: 0.0.0.0
+    volumes:
+      - ..:/home/vscode/environment:cached
+      - bundle-volume:/usr/local/bundle
+    working_dir: /home/vscode/environment
+    command: sleep infinity
+    ports:
+      - "3000:3000"
+volumes:
+  bundle-volume:
