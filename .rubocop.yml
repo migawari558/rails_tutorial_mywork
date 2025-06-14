@@ -1,8 +1,48 @@
-# Omakase Ruby styling for Rails
-inherit_gem: { rubocop-rails-omakase: rubocop.yml }
+# 拡張Gemを読み込むための設定（この部分を追加してください）
+require:
+  - rubocop-rails
+  - rubocop-performance
 
-# Overwrite or add rules to create your own house style
-#
-# # Use `[a, [b, c]]` not `[ a, [ b, c ] ]`
-# Layout/SpaceInsideArrayLiteralBrackets:
-#   Enabled: false
+# 継承する設定ファイルを指定
+inherit_gem:
+  rubocop-rails:
+    - config/default.yml
+  rubocop-performance:
+    - config/default.yml
+  # RSpecを使っている場合
+  # rubocop-rspec:
+  #   - config/default.yml
+
+AllCops:
+  # .ruby-version ファイルのバージョンを自動で参照
+  TargetRubyVersion: 3.3
+
+  # 新しいCop（ルール）をデフォルトで有効にする
+  NewCops: enable
+
+  # RuboCopのチェックから除外するファイル/ディレクトリ
+  Exclude:
+    - 'db/schema.rb'
+    - 'db/migrate/*'
+    - 'bin/*'
+    - 'config/initializers/*'
+    - 'config/environments/*'
+    - 'config/application.rb'
+    - 'config/routes.rb'
+    - 'lib/tasks/*'
+    - 'node_modules/**/*'
+    - 'vendor/**/*'
+    - 'tmp/**/*'
+    - '.git/**/*'
+
+# 日本語のコメントを許可
+Style/AsciiComments:
+  Enabled: false
+
+# クラスやモジュールのドキュメント（コメント）がなくても警告しない
+Style/Documentation:
+  Enabled: false
+
+# 長すぎる行のチェック（デフォルトは120文字）
+Layout/LineLength:
+  Max: 120
