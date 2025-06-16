@@ -31,6 +31,7 @@ group :development do
   gem 'rubocop-performance'
   gem 'rubocop-rails'
   gem 'ruby-lsp', '0.23.24'
+  gem 'ruby-lsp-rails'
   gem 'solargraph',          '0.53.4'
   gem 'web-console',         '4.2.0'
 end

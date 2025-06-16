@@ -46,3 +46,9 @@ Style/Documentation:
 # 長すぎる行のチェック（デフォルトは120文字）
 Layout/LineLength:
   Max: 120
+
+Layout/AccessModifierIndentation:
+  EnforcedStyle: indent
+
+Layout/IndentationConsistency:
+  EnforcedStyle: indented_internal_methods
