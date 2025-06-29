@@ -27,7 +27,7 @@ class ValidLogin < UsersLogin
   def setup
     super
     post login_path, params: { session: { email: @user.email,
-                                          password: 'testpassword' } }
+                                          password: 'password' } }
   end
 end
 

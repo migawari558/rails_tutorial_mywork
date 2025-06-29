@@ -25,7 +25,7 @@ module ActiveSupport
 
   class ActionDispatch::IntegrationTest
     # test_user としてログイン
-    def log_in_as(user, password: 'testpassword', remember_me: '1')
+    def log_in_as(user, password: 'password', remember_me: '1')
       post login_path, params: { session: { email: user.email,
                                             password:,
                                             remember_me: } }
