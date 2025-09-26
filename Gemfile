@@ -19,7 +19,7 @@ gem 'sassc-rails',     '2.1.2'
 gem 'sprockets-rails', '3.4.2'
 gem 'sqlite3', '1.6.1'
 gem 'stimulus-rails', '1.2.1'
-gem 'turbo-rails', '1.4.0'
+gem 'turbo-rails', '2.0.17'
 gem 'will_paginate', '3.3.1'
 
 group :development, :test do
