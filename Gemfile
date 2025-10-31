@@ -23,7 +23,7 @@ gem 'turbo-rails', '1.4.0'
 gem 'will_paginate', '3.3.1'
 
 group :development, :test do
-  gem 'debug', '1.7.1', platforms: %i[mri mingw x64_mingw]
+  gem 'debug', '1.11.0', platforms: %i[mri mingw x64_mingw]
   gem 'reline', '0.5.10'
 end
 
