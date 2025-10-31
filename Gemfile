@@ -18,7 +18,7 @@ gem 'rails',           '7.2.1'
 gem 'sassc-rails',     '2.1.2'
 gem 'sprockets-rails', '3.4.2'
 gem 'sqlite3', '1.6.1'
-gem 'stimulus-rails', '1.2.1'
+gem 'stimulus-rails', '1.3.4'
 gem 'turbo-rails', '1.4.0'
 gem 'will_paginate', '3.3.1'
 
